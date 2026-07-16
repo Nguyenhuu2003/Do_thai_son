@@ -1,9 +1,9 @@
 // Page data: derived from the actual portfolio content.
 // group = section label shown as a divider in the table of contents.
 const PAGES = [
-  { n: 1,  title: "Cover",                              group: "Giới thiệu" },
-  { n: 2,  title: "Thông tin & CV",                      group: "Giới thiệu" },
-  { n: 3,  title: "Mục lục dự án",                       group: "Giới thiệu" },
+  { n: 1,  title: "Cover",                              group: "About" },
+  { n: 2,  title: "Profile & CV",                      group: "About" },
+  { n: 3,  title: "Projects",                       group: "About" },
   { n: 4,  title: "UX/UI Project",                       group: "UX/UI Project" },
   { n: 5,  title: "Playee — Overview",                   group: "Playee · Payment Gateway" },
   { n: 6,  title: "Playee — User Flow",                  group: "Playee · Payment Gateway" },
